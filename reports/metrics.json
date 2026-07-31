@@ -1,0 +1,58 @@
+{
+  "n_customers": 4334,
+  "n_transactions": 391150,
+  "k_final": 5,
+  "silhouette_kmeans": 0.3528,
+  "pca_variance_explained": 0.9404,
+  "dbscan_eps": 0.341,
+  "dbscan_min_samples": 6,
+  "dbscan_n_clusters": 6,
+  "dbscan_n_noise": 273,
+  "elbow_silhouette_by_k": [
+    {
+      "k": 2,
+      "inertia": 10493.8007,
+      "silhouette": 0.438
+    },
+    {
+      "k": 3,
+      "inertia": 7986.5119,
+      "silhouette": 0.3879
+    },
+    {
+      "k": 4,
+      "inertia": 6382.8282,
+      "silhouette": 0.395
+    },
+    {
+      "k": 5,
+      "inertia": 5053.6038,
+      "silhouette": 0.3528
+    },
+    {
+      "k": 6,
+      "inertia": 4431.8389,
+      "silhouette": 0.344
+    },
+    {
+      "k": 7,
+      "inertia": 3975.8464,
+      "silhouette": 0.3398
+    },
+    {
+      "k": 8,
+      "inertia": 3538.9413,
+      "silhouette": 0.3089
+    },
+    {
+      "k": 9,
+      "inertia": 3260.547,
+      "silhouette": 0.2964
+    },
+    {
+      "k": 10,
+      "inertia": 2988.8308,
+      "silhouette": 0.3056
+    }
+  ]
+}
